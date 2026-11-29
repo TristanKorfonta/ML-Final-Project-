@@ -1,0 +1,37 @@
+# --- Machine Learning Outputs ---
+checkpoints/
+logs/
+runs/
+wandb/
+mlruns/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.env
+.venv/
+env/
+venv/
+ENV/
+.ipynb_checkpoints/
+
+# --- MATLAB ---
+*.asv
+*.m~
+*.mex*
+*.slxc
+*.autosave
+slprj/
+codegen/
+
+# --- IDEs & OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
